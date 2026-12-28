@@ -1,0 +1,139 @@
+# Muhsinaire Movie Nights
+
+> Find films for Muslim families by title, age, mood or running time. Age suggestions are approximate. AI summaries can miss details. Each film page links to sources.
+
+- [Discover](https://movies.muhsinaire.com/)
+- [About](https://movies.muhsinaire.com/about/)
+- [How we choose films](https://movies.muhsinaire.com/#standards)
+- [Collections](https://movies.muhsinaire.com/#collections)
+- [Our Family Reviews](https://movies.muhsinaire.com/#reviews)
+- [Contact](https://movies.muhsinaire.com/contact/)
+- [Terms of use](https://movies.muhsinaire.com/terms/)
+
+## Family reviews
+
+- [Family Movie Review: Meet the Robinsons](https://muhsinaire.substack.com/p/family-movie-review-meet-the-robinsons)
+
+## 121 recommended films
+
+- [The Wild Robot (2024)](https://movies.muhsinaire.com/films/the-wild-robot-2024/) · 102 min · About 8+ · Science fiction
+- [Mary Poppins (1964)](https://movies.muhsinaire.com/films/mary-poppins-1964/) · 139 min · About 6+ · Musical
+- [Flight of the Navigator (1986)](https://movies.muhsinaire.com/films/flight-of-the-navigator-1986/) · 90 min · About 8+ · Science fiction
+- [Song of the Sea (2014)](https://movies.muhsinaire.com/films/song-of-the-sea-2014/) · 93 min · About 7+ · Fantasy
+- [Honey, I Shrunk the Kids (1989)](https://movies.muhsinaire.com/films/honey-i-shrunk-the-kids-1989/) · 93 min · About 7+ · Comedy
+- [Ponyo (2008)](https://movies.muhsinaire.com/films/ponyo-2008/) · 101 min · About 7+ · Fantasy
+- [Meet the Robinsons (2007)](https://movies.muhsinaire.com/films/meet-the-robinsons-2007/) · 95 min · About 7+ · Science fiction
+- [The Iron Giant (1999)](https://movies.muhsinaire.com/films/the-iron-giant-1999/) · 86 min · About 8+ · Science fiction
+- [Homeward Bound: The Incredible Journey (1993)](https://movies.muhsinaire.com/films/homeward-bound-the-incredible-journey-1993/) · 84 min · About 6+ · Adventure
+- [Babe (1995)](https://movies.muhsinaire.com/films/babe-1995/) · 91 min · About 6+ · Comedy
+- [Paddington 2 (2017)](https://movies.muhsinaire.com/films/paddington-2-2017/) · 103 min · About 6+ · Comedy
+- [The Little Prince (2015)](https://movies.muhsinaire.com/films/the-little-prince-2015/) · 108 min · About 8+ · Fantasy
+- [WALL·E (2008)](https://movies.muhsinaire.com/films/wall-e-2008/) · 98 min · About 6+ · Science fiction
+- [Big Hero 6 (2014)](https://movies.muhsinaire.com/films/big-hero-6-2014/) · 102 min · About 8+ · Science fiction
+- [How to Train Your Dragon (2010)](https://movies.muhsinaire.com/films/how-to-train-your-dragon-2010/) · 98 min · About 8+ · Fantasy
+- [Ernest & Celestine (2012)](https://movies.muhsinaire.com/films/ernest-celestine-2012/) · 80 min · About 6+ · Comedy
+- [The Gruffalo (2009)](https://movies.muhsinaire.com/films/the-gruffalo-2009/) · 27 min · About 4+ · Fantasy
+- [Monsters, Inc. (2001)](https://movies.muhsinaire.com/films/monsters-inc-2001/) · 92 min · About 6+ · Comedy
+- [Finding Nemo (2003)](https://movies.muhsinaire.com/films/finding-nemo-2003/) · 100 min · About 6+ · Adventure
+- [Toy Story (1995)](https://movies.muhsinaire.com/films/toy-story-1995/) · 81 min · About 6+ · Comedy
+- [Up (2009)](https://movies.muhsinaire.com/films/up-2009/) · 96 min · About 7+ · Adventure
+- [Cool Runnings (1993)](https://movies.muhsinaire.com/films/cool-runnings-1993/) · 98 min · About 8+ · Sport
+- [A Bug's Life (1998)](https://movies.muhsinaire.com/films/a-bug-s-life-1998/) · 95 min · About 6+ · Adventure
+- [One Hundred and One Dalmatians (1961)](https://movies.muhsinaire.com/films/one-hundred-and-one-dalmatians-1961/) · 79 min · About 6+ · Adventure
+- [The Fox and the Hound (1981)](https://movies.muhsinaire.com/films/the-fox-and-the-hound-1981/) · 83 min · About 7+ · Drama
+- [Brother Bear (2003)](https://movies.muhsinaire.com/films/brother-bear-2003/) · 85 min · About 8+ · Fantasy
+- [Bolt (2008)](https://movies.muhsinaire.com/films/bolt-2008/) · 96 min · About 6+ · Adventure
+- [Charlotte's Web (2006)](https://movies.muhsinaire.com/films/charlotte-s-web-2006/) · 97 min · About 6+ · Drama
+- [Encanto (2021)](https://movies.muhsinaire.com/films/encanto-2021/) · 102 min · About 7+ · Musical
+- [Kung Fu Panda (2008)](https://movies.muhsinaire.com/films/kung-fu-panda-2008/) · 92 min · About 7+ · Comedy
+- [March of the Penguins (2005)](https://movies.muhsinaire.com/films/march-of-the-penguins-2005/) · 80 min · About 7+ · Nature
+- [Room on the Broom (2012)](https://movies.muhsinaire.com/films/room-on-the-broom-2012/) · 25 min · About 4+ · Fantasy
+- [Stick Man (2015)](https://movies.muhsinaire.com/films/stick-man-2015/) · 27 min · About 4+ · Fantasy
+- [The Gruffalo's Child (2011)](https://movies.muhsinaire.com/films/the-gruffalo-s-child-2011/) · 27 min · About 4+ · Fantasy
+- [Winnie the Pooh (2011)](https://movies.muhsinaire.com/films/winnie-the-pooh-2011/) · 63 min · About 4+ · Comedy
+- [Castle in the Sky (1986)](https://movies.muhsinaire.com/films/castle-in-the-sky-1986/) · 125 min · About 8+ · Fantasy
+- [Wolfwalkers (2020)](https://movies.muhsinaire.com/films/wolfwalkers-2020/) · 103 min · About 9+ · Fantasy
+- [Bridge to Terabithia (2007)](https://movies.muhsinaire.com/films/bridge-to-terabithia-2007/) · 96 min · About 10+ · Drama
+- [A Little Princess (1995)](https://movies.muhsinaire.com/films/a-little-princess-1995/) · 97 min · About 8+ · Drama
+- [Fantastic Mr. Fox (2009)](https://movies.muhsinaire.com/films/fantastic-mr-fox-2009/) · 87 min · About 8+ · Comedy
+- [Kubo and the Two Strings (2016)](https://movies.muhsinaire.com/films/kubo-and-the-two-strings-2016/) · 101 min · About 9+ · Fantasy
+- [Kung Fu Panda 2 (2011)](https://movies.muhsinaire.com/films/kung-fu-panda-2-2011/) · 90 min · About 8+ · Adventure
+- [The Secret of Kells (2009)](https://movies.muhsinaire.com/films/the-secret-of-kells-2009/) · 75 min · About 9+ · Fantasy
+- [The Incredible Journey (1963)](https://movies.muhsinaire.com/films/the-incredible-journey-1963/) · 80 min · About 7+ · Adventure
+- [Nim's Island (2008)](https://movies.muhsinaire.com/films/nim-s-island-2008/) · 96 min · About 7+ · Adventure
+- [The Absent-Minded Professor (1961)](https://movies.muhsinaire.com/films/the-absent-minded-professor-1961/) · 92 min · About 6+ · Comedy
+- [The Peanuts Movie (2015)](https://movies.muhsinaire.com/films/the-peanuts-movie-2015/) · 88 min · About 5+ · Comedy
+- [The LEGO Movie (2014)](https://movies.muhsinaire.com/films/the-lego-movie-2014/) · 100 min · About 7+ · Comedy
+- [The Water Horse: Legend of the Deep (2007)](https://movies.muhsinaire.com/films/the-water-horse-legend-of-the-deep-2007/) · 112 min · About 8+ · Fantasy
+- [Luca (2021)](https://movies.muhsinaire.com/films/luca-2021/) · 95 min · About 6+ · Fantasy
+- [The Borrowers (1997)](https://movies.muhsinaire.com/films/the-borrowers-1997/) · 89 min · About 7+ · Comedy
+- [The Sword in the Stone (1963)](https://movies.muhsinaire.com/films/the-sword-in-the-stone-1963/) · 79 min · About 6+ · Fantasy
+- [The Emperor's New Groove (2000)](https://movies.muhsinaire.com/films/the-emperor-s-new-groove-2000/) · 78 min · About 7+ · Comedy
+- [Swiss Family Robinson (1960)](https://movies.muhsinaire.com/films/swiss-family-robinson-1960/) · 126 min · About 8+ · Adventure
+- [The Incredibles (2004)](https://movies.muhsinaire.com/films/the-incredibles-2004/) · 115 min · About 8+ · Science fiction
+- [Pooh's Grand Adventure: The Search for Christopher Robin (1997)](https://movies.muhsinaire.com/films/pooh-s-grand-adventure-the-search-for-christopher-robin-1997/) · 76 min · About 5+ · Adventure
+- [The Aristocats (1970)](https://movies.muhsinaire.com/films/the-aristocats-1970/) · 78 min · About 6+ · Comedy
+- [The Lion King (1994)](https://movies.muhsinaire.com/films/the-lion-king-1994/) · 88 min · About 7+ · Adventure
+- [Bedknobs and Broomsticks (1971)](https://movies.muhsinaire.com/films/bedknobs-and-broomsticks-1971/) · 117 min · About 7+ · Fantasy
+- [Muppet Treasure Island (1996)](https://movies.muhsinaire.com/films/muppet-treasure-island-1996/) · 99 min · About 7+ · Comedy
+- [Treasure Planet (2002)](https://movies.muhsinaire.com/films/treasure-planet-2002/) · 95 min · About 9+ · Science fiction
+- [James and the Giant Peach (1996)](https://movies.muhsinaire.com/films/james-and-the-giant-peach-1996/) · 79 min · About 8+ · Adventure
+- [Chicken Little (2005)](https://movies.muhsinaire.com/films/chicken-little-2005/) · 81 min · About 6+ · Comedy
+- [Tarzan (1999)](https://movies.muhsinaire.com/films/tarzan-1999/) · 88 min · About 8+ · Adventure
+- [Tangled (2010)](https://movies.muhsinaire.com/films/tangled-2010/) · 100 min · About 7+ · Fantasy
+- [The Rescuers Down Under (1990)](https://movies.muhsinaire.com/films/the-rescuers-down-under-1990/) · 77 min · About 7+ · Adventure
+- [The Rescuers (1977)](https://movies.muhsinaire.com/films/the-rescuers-1977/) · 78 min · About 7+ · Adventure
+- [Alice in Wonderland (1951)](https://movies.muhsinaire.com/films/alice-in-wonderland-1951/) · 75 min · About 6+ · Fantasy
+- [Dumbo (1941)](https://movies.muhsinaire.com/films/dumbo-1941/) · 64 min · About 6+ · Adventure
+- [Bambi (1942)](https://movies.muhsinaire.com/films/bambi-1942/) · 70 min · About 6+ · Adventure
+- [Angels in the Outfield (1994)](https://movies.muhsinaire.com/films/angels-in-the-outfield-1994/) · 102 min · About 8+ · Sport
+- [The Big Green (1995)](https://movies.muhsinaire.com/films/the-big-green-1995/) · 100 min · About 7+ · Sport
+- [The Luck of the Irish (2001)](https://movies.muhsinaire.com/films/the-luck-of-the-irish-2001/) · 86 min · About 7+ · Sport
+- [Escape to Witch Mountain (1975)](https://movies.muhsinaire.com/films/escape-to-witch-mountain-1975/) · 97 min · About 8+ · Fantasy
+- [Frozen (2013)](https://movies.muhsinaire.com/films/frozen-2013/) · 102 min · About 6+ · Fantasy
+- [How to Train Your Dragon: The Hidden World (2019)](https://movies.muhsinaire.com/films/how-to-train-your-dragon-the-hidden-world-2019/) · 104 min · About 8+ · Fantasy
+- [Kung Fu Panda 3 (2016)](https://movies.muhsinaire.com/films/kung-fu-panda-3-2016/) · 95 min · About 7+ · Comedy
+- [Mary and the Witch's Flower (2017)](https://movies.muhsinaire.com/films/mary-and-the-witch-s-flower-2017/) · 103 min · About 8+ · Fantasy
+- [Minuscule 2: Mandibles from Far Away (2018)](https://movies.muhsinaire.com/films/minuscule-2-mandibles-from-far-away-2018/) · 92 min · About 6+ · Adventure
+- [Minuscule: Valley of the Lost Ants (2013)](https://movies.muhsinaire.com/films/minuscule-valley-of-the-lost-ants-2013/) · 89 min · About 6+ · Adventure
+- [Moana (2016)](https://movies.muhsinaire.com/films/moana-2016/) · 107 min · About 7+ · Fantasy
+- [Phineas and Ferb the Movie: Across the 2nd Dimension (2011)](https://movies.muhsinaire.com/films/phineas-and-ferb-the-movie-across-the-2nd-dimension-2011/) · 78 min · About 7+ · Comedy
+- [Ron's Gone Wrong (2021)](https://movies.muhsinaire.com/films/ron-s-gone-wrong-2021/) · 107 min · About 8+ · Comedy
+- [The BFG (2016)](https://movies.muhsinaire.com/films/the-bfg-2016/) · 117 min · About 7+ · Fantasy
+- [The Tale of Despereaux (2008)](https://movies.muhsinaire.com/films/the-tale-of-despereaux-2008/) · 93 min · About 7+ · Fantasy
+- [The Black Stallion (1979)](https://movies.muhsinaire.com/films/the-black-stallion-1979/) · 118 min · About 8+ · Adventure
+- [The Spiderwick Chronicles (2008)](https://movies.muhsinaire.com/films/the-spiderwick-chronicles-2008/) · 96 min · About 10+ · Fantasy
+- [The Mighty Ducks (1992)](https://movies.muhsinaire.com/films/the-mighty-ducks-1992/) · 104 min · About 9+ · Sport
+- [Cadet Kelly (2002)](https://movies.muhsinaire.com/films/cadet-kelly-2002/) · 101 min · About 8+ · Comedy
+- [Boy and the World (2013)](https://movies.muhsinaire.com/films/boy-and-the-world-2013/) · 80 min · About 9+ · Adventure
+- [Next Gen (2018)](https://movies.muhsinaire.com/films/next-gen-2018/) · 106 min · About 10+ · Science fiction
+- [Cinderella (1950)](https://movies.muhsinaire.com/films/cinderella-1950/) · 74 min · About 6+ · Fantasy
+- [Sleeping Beauty (1959)](https://movies.muhsinaire.com/films/sleeping-beauty-1959/) · 75 min · About 7+ · Fantasy
+- [Snow White and the Seven Dwarfs (1937)](https://movies.muhsinaire.com/films/snow-white-and-the-seven-dwarfs-1937/) · 83 min · About 7+ · Fantasy
+- [The Even Stevens Movie (2003)](https://movies.muhsinaire.com/films/the-even-stevens-movie-2003/) · 93 min · About 7+ · Comedy
+- [Paddington (2014)](https://movies.muhsinaire.com/films/paddington-2014/) · 95 min · About 7+ · Comedy
+- [The Secret Garden (1993)](https://movies.muhsinaire.com/films/the-secret-garden-1993/) · 101 min · About 8+ · Drama
+- [Shaun the Sheep Movie (2015)](https://movies.muhsinaire.com/films/shaun-the-sheep-movie-2015/) · 85 min · About 6+ · Comedy
+- [Robin Hood (1973)](https://movies.muhsinaire.com/films/robin-hood-1973/) · 83 min · About 6+ · Adventure
+- [The Jungle Book (1967)](https://movies.muhsinaire.com/films/the-jungle-book-1967/) · 78 min · About 6+ · Musical
+- [Recess: School's Out (2001)](https://movies.muhsinaire.com/films/recess-school-s-out-2001/) · 82 min · About 7+ · Science fiction
+- [Fantasia 2000 (1999)](https://movies.muhsinaire.com/films/fantasia-2000-1999/) · 75 min · About 7+ · Musical
+- [Oliver & Company (1988)](https://movies.muhsinaire.com/films/oliver-company-1988/) · 74 min · About 7+ · Musical
+- [Newsies (1992)](https://movies.muhsinaire.com/films/newsies-1992/) · 121 min · About 10+ · Musical
+- [Tom and Huck (1995)](https://movies.muhsinaire.com/films/tom-and-huck-1995/) · 97 min · About 10+ · Adventure
+- [Nausicaä of the Valley of the Wind (1984)](https://movies.muhsinaire.com/films/nausicaa-of-the-valley-of-the-wind-1984/) · 117 min · About 11+ · Science fiction
+- [Ratatouille (2007)](https://movies.muhsinaire.com/films/ratatouille-2007/) · 111 min · About 7+ · Comedy
+- [Cars (2006)](https://movies.muhsinaire.com/films/cars-2006/) · 117 min · About 7+ · Sport
+- [Toy Story 3 (2010)](https://movies.muhsinaire.com/films/toy-story-3-2010/) · 103 min · About 8+ · Adventure
+- [101 Dalmatians (1996)](https://movies.muhsinaire.com/films/101-dalmatians-1996/) · 103 min · About 7+ · Comedy
+- [Honey, We Shrunk Ourselves! (1997)](https://movies.muhsinaire.com/films/honey-we-shrunk-ourselves-1997/) · 74 min · About 8+ · Science fiction
+- [The Game Plan (2007)](https://movies.muhsinaire.com/films/the-game-plan-2007/) · 110 min · About 8+ · Sport
+- [Frozen II (2019)](https://movies.muhsinaire.com/films/frozen-ii-2019/) · 103 min · About 8+ · Fantasy
+- [National Treasure (2004)](https://movies.muhsinaire.com/films/national-treasure-2004/) · 131 min · About 9+ · Adventure
+- [Remember the Titans (2000)](https://movies.muhsinaire.com/films/remember-the-titans-2000/) · 113 min · About 11+ · Sport
+- [Holes (2003)](https://movies.muhsinaire.com/films/holes-2003/) · 117 min · About 10+ · Adventure
+- [Heavyweights (1995)](https://movies.muhsinaire.com/films/heavyweights-1995/) · 100 min · About 10+ · Comedy
+- [Babe: Pig in the City (1998)](https://movies.muhsinaire.com/films/babe-pig-in-the-city-1998/) · 97 min · About 9+ · Adventure
+- [How to Train Your Dragon 2 (2014)](https://movies.muhsinaire.com/films/how-to-train-your-dragon-2-2014/) · 102 min · About 9+ · Fantasy
+- [Oliver! (1968)](https://movies.muhsinaire.com/films/oliver-1968/) · 153 min · About 11+ · Musical
+- [The LEGO Batman Movie (2017)](https://movies.muhsinaire.com/films/the-lego-batman-movie-2017/) · 104 min · About 8+ · Comedy

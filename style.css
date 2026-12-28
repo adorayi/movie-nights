@@ -14,3 +14,5 @@
 @media(max-width:900px){.feature .artwork{position:static;max-width:320px}.feature .lead,.feature .reason{font-size:16px}}@media(max-width:650px){.feature{margin:18px 0}.feature .artwork{width:57%}.feature .chips button{font-size:13px;padding:10px 13px}.feature h1{font-size:34px}}
 
 .feature h1,.copy h3{overflow-wrap:anywhere}.pic{background-position:center}a:focus-visible{outline-offset:2px}.grid article a{display:block;height:100%}.grid article a:hover h3{color:#835414} .grid article a:hover{text-decoration:none}
+
+footer.wrap{flex-wrap:wrap}main.wrap.policy{padding-block:44px}main.wrap.policy a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}

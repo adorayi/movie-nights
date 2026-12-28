@@ -1,0 +1,28 @@
+# Muhsinaire Movie Nights
+
+> Find films for Muslim families by title, age, mood or running time. Age suggestions are approximate. AI summaries can miss details. Each film page links to sources.
+
+## Site
+
+- [Discover](https://movies.muhsinaire.com/)
+- [About](https://movies.muhsinaire.com/about/)
+- [How we choose films](https://movies.muhsinaire.com/#standards)
+- [Collections](https://movies.muhsinaire.com/#collections)
+- [Our Family Reviews](https://movies.muhsinaire.com/#reviews)
+- [Contact](https://movies.muhsinaire.com/contact/)
+- [Terms of use](https://movies.muhsinaire.com/terms/)
+
+## Film discovery
+
+- [Recommended films in Markdown](https://movies.muhsinaire.com/index.md)
+- [Sitemap](https://movies.muhsinaire.com/sitemap.xml)
+- [Catalogue JSON](https://movies.muhsinaire.com/catalogue.json) — Only records with `selection` equal to `pick` are recommendations. Other titles are for explicit lookup only.
+- [MCP server card](https://movies.muhsinaire.com/.well-known/mcp/server-card.json) — Use search_movies for public catalogue searches.
+
+## Published family reviews
+
+- [Family Movie Review: Meet the Robinsons](https://muhsinaire.substack.com/p/family-movie-review-meet-the-robinsons)
+
+## Contact
+
+- [Email Muhsinaire](mailto:muhsinaire@gmail.com)

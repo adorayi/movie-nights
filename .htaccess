@@ -1,0 +1,17 @@
+# Only switch the catalogue when the client explicitly accepts Markdown.
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset UTF-8 .md .txt
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} "(^|,)[[:space:]]*text/markdown([[:space:]]*;[^,]*)?([[:space:]]*,|$)" [NC]
+  RewriteCond %{HTTP_ACCEPT} "!text/markdown[^,]*;[[:space:]]*q=0(\.0*)?([[:space:]]*[,;]|$)" [NC]
+  RewriteRule ^(index\.html)?$ index.md [L]
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.(html|md)$">
+    Header merge Vary "Accept"
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
+</IfModule>
