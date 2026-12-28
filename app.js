@@ -3,6 +3,13 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceA
 const norm=s=>s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,'')
 const groups={'If you loved Song of the Sea':f=>f.folk&&f.id!=='mn-0005','If you loved Meet the Robinsons':f=>f.like,'Under 30 minutes':f=>f.short,'Studio Ghibli':f=>f.studio==='Studio Ghibli','World cinema':f=>f.country!=='US','Inventions and curiosity':f=>f.ideas,'Animal stories':f=>f.animal}
 const films=window.catalogue,art=Object.fromEntries(['hero','glove','grid','sheet0','sheet1','sheet2','sheet3','sheet4','sheet5','sheet6','sheet7','tablet','ihsan-habits','tv','draw','budget'].map(k=>[k,'/assets/'+k+'.webp'])),start=location.pathname.split('/')[2]||'home'
+// Keep previously generated film pages in sync when the first review goes live.
+if(films.some(f=>f.essay)&&!$('nav a[href="/#reviews"]')){
+ const reviews=document.createElement('a')
+ reviews.href='/#reviews'
+ reviews.textContent='Our Family Reviews'
+ $('nav a[href="/#about"]').before(reviews)
+}
 const key='muhsinaire-movies-v1'
 let db={saved:[],watched:[],prefs:{}},volatile=false
 try{Object.assign(db,JSON.parse(localStorage.getItem(key)||'{}'));localStorage.setItem(key,JSON.stringify(db))}catch{volatile=true}
