@@ -1,14 +1,26 @@
 # Muhsinaire Movie Nights
 
-The root of main is a ready-to-serve static site. Deploy the repository root to the document root for movies.muhsinaire.com. No build command, database, API keys or Node service are needed on the host. Preserve the assets and films directories, use index.html for directory requests and enable HTTPS. Do not rewrite all requests to the home page.
+[Browse the live catalogue](https://movies.muhsinaire.com/) · [How we choose films](https://movies.muhsinaire.com/#standards) · [Meet the Robinsons](https://movies.muhsinaire.com/films/meet-the-robinsons-2007/)
 
-- Catalogue https://movies.muhsinaire.com/
-- Meet the Robinsons https://movies.muhsinaire.com/films/meet-the-robinsons-2007/
+Movie Nights helps Muslim families find a film to watch together. Families can browse collections, filter by age, mood or running time, and save films to a watchlist in their browser.
 
-Check both links in a signed-out browser after connecting hosting. The repository does not configure DNS.
+We use AI to summarise published reviews and link to the original sources. Age suggestions are approximate, and summaries can miss details. A catalogue entry does not mean our family has watched the film.
 
-## Maintenance
+## What’s live
 
-Edit public film records in catalogue.json. Keep IDs and slugs stable. Set selection to pick for discovery or skip for opt-in search only. No personal records, unapproved articles or research notes belong in this public repository. To pair a published essay, add an essay object containing title, date, excerpt and the verified Muhsinaire Substack post URL in url. Only include approved public material.
+Hostinger serves the static site at [movies.muhsinaire.com](https://movies.muhsinaire.com/) from the root of `main`. The generated pages are committed to GitHub, so the host needs no build command or Node server.
 
-Run node build.mjs with Node 22+ from the project root. Commit the generated HTML, catalogue.js and sitemap with the source change. To withdraw a page remove the corresponding films directory as well. Preview with python3 -m http.server 8000 and visit http://localhost:8000/. Playfair Display and Inter notices are in assets.
+The [28 December 2026 update](https://github.com/adorayi/movie-nights/commit/06158bb4ec62711ef6a3eb3db4f1343dfe4bfda5) brought Discover to **114 recommended films**. Three additional titles were available through opt-in search and direct links. The unfiltered Discover page shows the latest recommendation count.
+
+## Updating the catalogue
+
+1. Edit [catalogue.json](catalogue.json). Keep existing IDs and slugs stable so watchlists and shared links keep working. Use `pick` for recommendations and `skip` for titles outside the picks. Keep private notes and unpublished drafts out of the repository.
+2. Run `node build.mjs` from the repository root to validate the records and regenerate the site. For a withdrawn film, also remove its old directory under `films/`.
+3. Preview with `python3 -m http.server 8000`. Open [the local site](http://localhost:8000/), search for the changed film and reload its individual page.
+4. Commit the source, generated pages, `catalogue.js`, sitemap and any new artwork together. After deployment, verify the live catalogue and the changed film URL in a private browser window.
+
+## Linking a family review
+
+Published Substack posts are linked manually. Add an `essay` object to the matching film with `title`, `date`, `excerpt` and the published Muhsinaire Substack `url`, then rebuild. The site shows **Our Family Reviews** once at least one film has an essay.
+
+Font licences for Playfair Display and Inter are in [assets](assets/).
