@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), dlg=$('dialog'), page=$('#page')
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const norm=s=>s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,'')
 const groups={'If you loved Song of the Sea':f=>f.folk&&f.id!=='mn-0005','If you loved Meet the Robinsons':f=>f.like,'Under 30 minutes':f=>f.short,'Studio Ghibli':f=>f.studio==='Studio Ghibli','World cinema':f=>f.country!=='US','Inventions and curiosity':f=>f.ideas,'Animal stories':f=>f.animal}
-const films=window.catalogue,art=Object.fromEntries(['hero','glove','grid','sheet0','sheet1','sheet2','sheet3','sheet4','sheet5','sheet6','sheet7','tablet','ihsan-habits','tv','draw','budget'].map(k=>[k,'/assets/'+k+'.webp'])),start=location.pathname.split('/')[2]||'home'
+const films=window.catalogue,art=Object.fromEntries(['hero','glove','grid','sheet0','sheet1','sheet2','sheet3','sheet4','sheet5','sheet6','sheet7','sheet8','tablet','ihsan-habits','tv','draw','budget'].map(k=>[k,'/assets/'+k+'.webp'])),start=location.pathname.split('/')[2]||'home'
 // Keep previously generated film pages in sync when the first review goes live.
 if(films.some(f=>f.essay)&&!$('nav a[href="/#reviews"]')){
  const reviews=document.createElement('a')
@@ -45,7 +45,8 @@ const reassurance='<p class="reassure">AI summaries of published reviews can mis
 const standardsPage=`<section class="wrap policy"><a href="/">← Discover</a>
 <h1>How we choose our films</h1>
 <p>We started with a question we kept asking at home. What’s worth watching with the kids tonight?</p>
-<p>We use AI to pull together what other reviewers have written and shortlist stories we think Muslim families might enjoy. We leave out films when the reports describe sexualisation, explicit sexual content or the promotion of same-sex romance.</p>
+<p>We use AI to pull together what other reviewers have written and shortlist stories we think Muslim families might enjoy. We leave out films when the reports describe sexualisation, explicit sexual content, exposed nudity or the promotion of same-sex romance.</p>
+<p>We generally skip films where romance is the main story. A brief kiss, a crush or mild flirting can still appear in our picks. We mention these details when we find them.</p>
 <p>Some of our favourite stories deal with loss. Others draw on mythology or show people making bad choices. Those can be the very things we end up talking about afterwards.</p>
 <p>We haven’t watched every film. Ages are rough suggestions, and summaries can miss things. Each film links to longer reviews.</p>
 <a class="standards" href="/">Back to Discover →</a></section>`
@@ -139,5 +140,5 @@ document.addEventListener('click',e=>{
 })
 window.addEventListener('pageshow',e=>{if(e.persisted){try{Object.assign(db,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}render()}})
 window.addEventListener('hashchange',()=>{dlg.close();render();window.scrollTo(0,0)})
-for(let k of ['grid','glove','sheet0','sheet1','sheet2','sheet3','sheet4','sheet5','sheet6','sheet7'])document.documentElement.style.setProperty('--'+k,'url('+art[k]+')')
+for(let k of ['grid','glove','sheet0','sheet1','sheet2','sheet3','sheet4','sheet5','sheet6','sheet7','sheet8'])document.documentElement.style.setProperty('--'+k,'url('+art[k]+')')
 render()
