@@ -16,3 +16,13 @@
 .feature h1,.copy h3{overflow-wrap:anywhere}.pic{background-position:center}a:focus-visible{outline-offset:2px}.grid article a{display:block;height:100%}.grid article a:hover h3{color:#835414} .grid article a:hover{text-decoration:none}
 
 footer.wrap{flex-wrap:wrap}main.wrap.policy{padding-block:44px}main.wrap.policy a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+
+/* Give the Habits calendar room to show all three daily schedules. */
+@media(min-width:1100px){
+  .appcard[href*="habits.muhsinaire.com"]{grid-template-columns:49% 1fr}
+  .appcard img[src$="ihsan-habits.webp"]{height:100%;object-fit:cover;object-position:center}
+}
+@media(max-width:650px){
+  .appcard[href*="habits.muhsinaire.com"]{display:block}
+  .appcard img[src$="ihsan-habits.webp"]{height:auto}
+}
