@@ -26,3 +26,18 @@ footer.wrap{flex-wrap:wrap}main.wrap.policy{padding-block:44px}main.wrap.policy 
   .appcard[href*="habits.muhsinaire.com"]{display:block}
   .appcard img[src$="ihsan-habits.webp"]{height:auto}
 }
+
+/* Keep the dashboard original and open it at full resolution on tap. */
+.home-preview {
+ display:block; position:relative; aspect-ratio:1536/910;
+ background:url(/assets/tablet.webp?v=family6) center/100% 100% no-repeat;
+ border-radius:16px; overflow:hidden; box-shadow:0 12px 30px #10192733;
+}
+.home-preview::before {
+ content:""; position:absolute; inset:0; background:#0b0b0b;
+ clip-path:polygon(20.8% 13.5%,82.7% 12%,79.6% 75.5%,16.5% 72.2%);
+}
+.home-preview img {
+ position:absolute; left:18.7%; top:14.8%; width:61.5%; height:57.7%;
+ transform:skew(-5.8deg,0.4deg); border-radius:1.7% / 3%; box-shadow:none;
+}
