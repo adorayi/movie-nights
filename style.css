@@ -7,9 +7,9 @@
 @media(max-width:650px){.logo strong{font-size:19px}.logo span{font-size:13px;padding-left:9px}.logo{gap:9px}.hero img{width:100%;height:55vw;object-position:center;position:relative;display:block;mask-image:linear-gradient(black 73%,transparent)}.hero:before{display:none}.hero .wrap{padding:0 0 28px;margin-top:-5vw}.hero p,.hero h1{max-width:100%}.hero p{font-size:15px;margin:10px 0 18px}.hero h1{font-size:36px}.hero small{display:none}.hero a{margin-bottom:4px}.bar{gap:6px;font-size:13px}.bar>*{padding:9px}.bar input{min-width:90px;width:30%}.bar select:last-child{width:75px}.copy h3{font-size:18px}.copy p,.meta{font-size:12px}.copy{padding:11px}.grid{gap:10px}.mark{top:5px;right:5px}.two{grid-template-columns:1fr}section.wrap{padding:25px 0}.row{gap:7px}dialog{width:100%;max-width:none;height:100dvh;max-height:none;border-radius:0;padding:18px}.actions{bottom:-18px}footer{flex-wrap:wrap}}
 .standards{font-weight:600;text-decoration:underline;text-underline-offset:3px;color:#63451c;display:inline-block}.reassure{font-size:14px;color:#455569;margin:12px 0 20px}.reassure a{margin-left:4px}.policy{max-width:760px;font-size:17px;line-height:1.7}.policy small{margin-top:32px}.policy h2{font-size:28px;margin-top:34px}.policy h1{font-size:clamp(34px,5vw,54px)}dialog label select{min-width:0}
 .draftgrid{margin:20px 0 38px}.box a{overflow-wrap:anywhere}.tint small{margin-bottom:8px}
-.feature{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:6%;margin:32px 0}.feature .pic,.appcard{border-radius:16px;overflow:hidden}.feature .lead{font:400 1.23rem/1.55 inter,Arial}.feature h3{margin:0}.feature .gold{background:#e4bd7b}.links{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px}.appcard{background:white;border:1px solid #ddd;display:grid;align-items:center;grid-template-columns:42% 1fr}.appcard img{width:100%;display:block}.appcard:hover{border-color:#aa8049;text-decoration:none}.appcard:hover h3{text-decoration:underline}
-@media(max-width:900px){.appcard{display:block}.appcard img{height:auto;aspect-ratio:1.38;object-fit:cover;object-position:top}.feature{display:block}.feature .pic{width:min(100%,400px);margin-bottom:25px}.feature small{letter-spacing:.09em}}
-@media(max-width:650px){.appcard{display:grid;grid-template-columns:37% 1fr}.appcard img{aspect-ratio:auto}.feature .pic{width:65%}.feature .lead{font-size:17px}}
+.feature{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:6%;margin:32px 0}.feature .pic,.appcard{border-radius:16px;overflow:hidden}.feature .lead{font:400 1.23rem/1.55 inter,Arial}.feature h3{margin:0}.feature .gold{background:#e4bd7b}.links{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px}.appcard:hover{border-color:#aa8049;text-decoration:none}.appcard:hover h3{text-decoration:underline}
+@media(max-width:900px){.feature{display:block}.feature .pic{width:min(100%,400px);margin-bottom:25px}.feature small{letter-spacing:.09em}}
+@media(max-width:650px){.feature .pic{width:65%}.feature .lead{font-size:17px}}
 .feature .lead{font-size:1.12rem;line-height:1.58}.feature .reason{font-size:1.04rem;line-height:1.65}.feature h1{font-size:clamp(34px,4vw,58px)}.feature .chips{margin:16px 0 24px}.feature .links{margin-top:7px}.feature .artwork{position:sticky;top:30px}.feature .tint{margin:22px 0}.feature .pic{width:100%}
 @media(max-width:900px){.feature .artwork{position:static;max-width:320px}.feature .lead,.feature .reason{font-size:16px}}@media(max-width:650px){.feature{margin:18px 0}.feature .artwork{width:57%}.feature .chips button{font-size:13px;padding:10px 13px}.feature h1{font-size:34px}}
 
@@ -17,35 +17,34 @@
 
 footer.wrap{flex-wrap:wrap}main.wrap.policy{padding-block:44px}main.wrap.policy a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 
-/* Give the Habits calendar room to show all three daily schedules. */
-@media(min-width:1100px){
-  .appcard[href*="habits.muhsinaire.com"]{grid-template-columns:49% 1fr}
-  .appcard img[src$="ihsan-habits.webp"]{height:100%;object-fit:cover;object-position:center}
-}
-@media(max-width:650px){
-  .appcard[href*="habits.muhsinaire.com"]{display:block}
-  .appcard img[src$="ihsan-habits.webp"]{height:auto}
-}
-
-/* Keep the dashboard original and open it at full resolution on tap. */
+/* A front-facing frame keeps the entire calendar at its native aspect ratio. */
 .home-preview {
- display:block; position:relative; container-type:inline-size; aspect-ratio:1536/910;
- background:url(/assets/tablet.webp?v=family6) center/100% 100% no-repeat;
- border-radius:16px; overflow:hidden; box-shadow:0 12px 30px #10192733;
+ display:block; position:relative; width:100%; padding:2.5%;
+ background:#0b0c10; border:2px solid #989ca4; border-radius:5% / 8%;
+ box-shadow:inset 0 0 0 2px #25272c,0 18px 28px -10px #070e1a99;
 }
 .home-preview::before {
- content:""; position:absolute; inset:0; background:#0b0b0b;
- clip-path:polygon(20.8% 13.5%,82.7% 12%,79.6% 75.5%,16.5% 72.2%);
+ content:"";position:absolute;top:2%;left:50%;width:1%;aspect-ratio:1;
+ background:#25354b;border:1px solid #34363a;border-radius:50%;transform:translate(-50%,-50%);
 }
-/* Map the four screen corners in the 1536 x 1024 photo to
-   (324,142), (1266,126), (1219,767), (256,736). Perspective
-   scales with the photo width. The top and bottom slopes differ. */
-.home-preview img {
- position:absolute; left:21.09375%; top:13.8671875%; width:100%; height:100%;
- transform-origin:0 0;
- transform:perspective(100cqw) matrix3d(
-  .56906482,-.00966564,.07209813,0,
-  -.06472447,.56538726,.03798849,0,
-  0,0,1,0, 0,0,0,1);
- border-radius:1.7% / 3%; box-shadow:none;
+.home-preview img {display:block;width:100%;height:auto;border-radius:2% / 3%;box-shadow:none}
+.about h2 {font-size:1.6rem;margin:4px 0 10px}
+.about p:last-child {margin-bottom:0}
+.family-apps > p {margin:0 0 22px;color:#455569}
+.appcard {
+ display:grid; grid-template-columns:42% 1fr; position:relative;
+ background:white;border:1px solid #ddd;
 }
+.appcard img {
+ position:absolute;inset:0 auto 0 0;width:42%;height:100%;
+ object-fit:cover;object-position:top center;
+}
+.appcard .copy {grid-column:2;padding:clamp(16px,2vw,32px) 20px;min-height:clamp(190px,15vw,240px)}
+.appcard .copy h3 {margin:0 0 9px}
+.appcard .copy p {font-size:1rem;line-height:1.5}
+@media(max-width:1050px) and (min-width:651px), (max-width:480px){
+ .appcard {display:block}
+ .appcard img {display:block;position:static;width:100%;height:auto;aspect-ratio:1.65}
+ .appcard .copy {min-height:0;padding:18px}
+}
+.family-apps .grid {grid-auto-rows:1fr}
